@@ -21,9 +21,9 @@
     "@fontsource/archivo": "^5.0.0",
     "@fontsource/archivo-narrow": "^5.0.0",
     "@fontsource/ibm-plex-mono": "^5.0.0",
-    "three": "0.186.1"
+    "three": "0.187.0"
   },
   "devDependencies": {
-    "playwright": "1.64.1"
+    "playwright": "1.65.1"
   }
 }
